@@ -1,0 +1,8 @@
+pandas
+numpy
+scipy
+pyarrow
+scikit-learn
+pytest
+# Stage 5 (scripts/07_capital.py) also needs the C++ toolkit. It compiles C++, so it is not listed here:
+#   pip install git+https://github.com/sarunphatsoon/risk-toolkit.git
